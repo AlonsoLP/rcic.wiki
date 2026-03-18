@@ -1,6 +1,6 @@
 # Welcome to the RC Info Center (RCIC) Wiki
 
-**RC Info Center (RCIC)** is a highly optimized, lightweight telemetry script designed specifically for EdgeTX 2.9+ transmitters. It transforms your radio's screen into a powerful, tabbed flight dashboard.
+**RC Info Center (RCIC)** is a highly optimized, full-featured telemetry script designed specifically for EdgeTX 2.9+ transmitters. It transforms your radio's screen into a powerful, tabbed flight dashboard.
 
 ## Design Philosophy
 RCIC was built from the ground up to respect the constrained hardware of STM32 processors found in modern radios. To ensure zero lag and maintain a high refresh rate, the script utilizes:
