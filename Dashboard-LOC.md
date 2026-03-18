@@ -6,7 +6,7 @@ Lost your quad in tall grass, a cornfield, or thick brush? The **LOC** tab is a 
 Navigate to the LOC tab and press **[ENTER]** to activate the tracker. As you physically move with your radio, RCIC will analyze the signal updates.
 
 * **Audio Tracker (Geiger-Counter):** RCIC emits dynamic acoustic beeps. As the signal improves (meaning you are walking in the right direction), the beeps speed up and the pitch shifts higher, exactly like a Geiger counter.
-* **Haptic Feedback:** Need to track in a noisy environment? Press the **[+]** button while the locator is active to toggle physical controller vibrations that match the tracking beeps.
+* **Haptic Feedback:** Need to track in a noisy environment? Activate **Haptic** option in [[Configuration Menu]] to toggle physical controller vibrations that match the tracking beeps.
 * **Visual Interface:** The screen displays the raw dBm signal, the transmit power (mW), and a calculated percentage (0% to 100%) visualized by a segmented bar graph that fills up as you approach the model.
 
 ## 🕵️‍♂️ Pro-Tips for Directional Tracking
