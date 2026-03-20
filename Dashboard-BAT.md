@@ -9,7 +9,7 @@ The **BAT** tab is your propulsion system's command center. RCIC does much more 
   * **LiHV:** Min 3.2V / Max 4.35V
   * **LiIon:** Min 2.8V / Max 4.2V
 * **Flight Time Estimator (`~m`):** By reading your real-time current draw (Amps) and cross-referencing it with your configured battery capacity (mAh) and current voltage, RCIC estimates your remaining flight time in minutes. *(Pro Tip: Make sure to accurately set your `BAT MAH` in the config menu for this to work flawlessly).*
-* **TX Warning:** The top right corner monitors your radio's internal battery. If your transmitter voltage drops below your customized safe limit, it will flash with inverted colors to warn you before the radio shuts off mid-flight.
+* **Drone & TX Battery Warning:** Monitors your drone and radio internal battery. If voltage drops below your customized safe limit, it will flash with inverted colors (with audio and haptic if configured and supported) to warn you.
 
 ## 🛡️ Anti-Sag Technology (Smart Alarms)
 One of RCIC's most advanced features is **Anti-Sag**. 
