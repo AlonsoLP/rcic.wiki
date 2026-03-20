@@ -2,6 +2,10 @@
 
 The **BAT** tab is your propulsion system's command center. RCIC does much more than just read voltage; it actively analyzes your battery's health in real-time to prevent unexpected power losses.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f4148f3f-0a61-4153-87d7-569a8c24495b">
+</p>
+
 ## Core Features
 * **Total Voltage (RxBt) & Cell Voltage (VCELL):** Read total pack voltage in giant, easy-to-glance font. The script autonomously detects your cell count (e.g., 4S, 6S) with a smart 0.05V margin, ensuring fully charged packs are calculated correctly without jumping to the wrong cell count.
 * **Dynamic Chemistry Selector:** Press **[ENTER]** on this screen to cycle through battery profiles. This instantly adjusts the visual percentage bar and the threshold for low-voltage alarms:
