@@ -2,6 +2,10 @@
 
 Lost your quad in tall grass, a cornfield, or thick brush? The **LOC** tab is a dedicated directional tracking tool that uses your receiver's RSSI signal strength to guide you right to it.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9da64922-fe4e-4239-a54b-b3af538cc1aa">
+</p>
+
 ## How to Use the Locator
 Navigate to the LOC tab and press **[ENTER]** to activate the tracker. As you physically move with your radio, RCIC will analyze the signal updates.
 
