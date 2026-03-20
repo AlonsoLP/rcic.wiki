@@ -2,6 +2,10 @@
 
 RCIC includes a native overlay menu, allowing you to tweak parameters without connecting to a computer or editing Lua code. 
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6c0a3e8f-e3e7-46f3-b6e6-452d6356f61f">
+</p>
+
 ## Accessing the Menu
 While the RCIC dashboard is running, **long-press your [MENU] button** (or the button you used to launch the script). 
 
