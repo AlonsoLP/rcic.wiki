@@ -2,6 +2,10 @@
 
 The **TOT** tab acts as your flight's "black box." It records the absolute extremes of your current flight session. 
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/89e6f037-4b86-4a1c-a0d2-6e8343a1fd2b">
+</p>
+
 *(Note: Always press **[ENTER]** on this tab to manually reset all counters after swapping to a fresh battery).*
 
 ## Session Analytics
