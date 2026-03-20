@@ -6,7 +6,7 @@ RCIC includes a native overlay menu, allowing you to tweak parameters without co
 While the RCIC dashboard is running, **long-press your [MENU] button** (or the button you used to launch the script). 
 
 * **Navigation:** Scroll through settings using the **Rotary Wheel** or **[+]** and **[-]** buttons.
-* **Editing:** Press **[ENTER]** to select a value (the text will invert). Use the scroll wheel to adjust the value, then press **[ENTER]** to confirm.
+* **Editing:** Press **[ENTER]** to select a value (the text will invert). Use the scroll wheel to adjust the value, then press **[ENTER]** to confirm or **[RTN]** to discard changes.
 * **Saving:** Press **[RTN]** or long-press the **[MENU]** button to close the overlay. All changes are instantly saved to a persistent file (`/SCRIPTS/TELEMETRY/rcic.cfg`) on your SD card.
 
 ## Parameter Breakdown
@@ -24,3 +24,5 @@ While the RCIC dashboard is running, **long-press your [MENU] button** (or the b
 | **Battery MAH** | Define your battery's total capacity (e.g., `1500mAh`). This is critical for the BAT tab to accurately estimate remaining flight time. |
 | **Min Sats** | The minimum threshold of locked satellites required to validate a GPS fix. If below this number, coordinates won't update and "WAITING GPS" flashes. |
 | **Haptic** | Enables vibration pulses on supported radios as a supplementary alert channel alongside audio and visual indicators. |
+| **Auto Tab** | Automatically switches to GPS (if fixed) or LOC (fallback) tab when telemetry is lost for quick drone finding. |
+| **Arm SW** | Configures a radio switch to detect drone arm/disarmed status. |
