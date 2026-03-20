@@ -2,6 +2,10 @@
 
 The **GPS** tab is essential for long-range flying, cinematic cruising, and worst-case scenario recovery. It turns your radio into a reliable offline navigation tool.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/85184742-3bdd-45ca-a68e-ef6ee8d3d303">
+</p>
+
 ## Core Features
 * **High-Precision Coordinates:** Displays Latitude and Longitude with strict 6-decimal precision. RCIC includes logic to filter out impossible "teleport jumps" or cold-start `0,0` coordinates, ensuring your data is always valid.
 * **Variometer (VSpd):** Displays your vertical speed (climb/descent rate) in m/s. It pulls data directly from flight controller sensors, or calculates it mathematically via altitude deltas. *This is vital if you lose video feed and need to know if your drone is falling or maintaining altitude.*
