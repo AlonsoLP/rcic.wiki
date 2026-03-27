@@ -6,11 +6,11 @@
 ### 🎛 The Dashboards
 * [[BAT: Battery Monitoring|Dashboard-BAT]]
 * [[GPS: Navigation & Recovery|Dashboard-GPS]]
-* [[RAD: Tactical Radar|Dashboard-RAD]]
+* [[TOT: Totals & Statistics|Dashboard-TOT]]
+* [[LOC: Drone Locator|Dashboard-LOC]]
 * [[LNK: Link Quality|Dashboard-LNK]]
 * [[PWR: Power & Efficiency|Dashboard-PWR]]
-* [[LOC: Drone Locator|Dashboard-LOC]]
-* [[TOT: Totals & Statistics|Dashboard-TOT]]
+* [[RAD: Tactical Radar|Dashboard-RAD]]
 
 ### 🚀 Deep Dive
 * [[Advanced Features|Advanced-Features]]
